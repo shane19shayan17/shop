@@ -5,7 +5,7 @@ import { useContext } from "react";
 import CardProduct from "../Components/card/cardProduct";
 import Link from "next/link";
 
-const card = () => {
+const Card = () => {
 
     // get card product from context 
     const store = useContext(storeContext);
@@ -92,4 +92,4 @@ const card = () => {
     );
 }
 
-export default card;
+export default Card;
