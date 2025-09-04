@@ -1,5 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Store from "../context/store";
+import Header from "./Components/header/header";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,10 +21,16 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfgTgDbUl7R9yXEbSnv-D2OpHFTpeO-a3b5iRQpayCxnr3X-hQbmlECxpPTQ5bouwoZ9s&usqp=CAU" type="image/x-icon" />
+      </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased p-5`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased p-0 m-0 box-border`}
       >
-        {children}
+        <Store>
+          <Header/>
+          {children}
+        </Store>
       </body>
     </html>
   );
