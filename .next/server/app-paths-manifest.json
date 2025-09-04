@@ -1,6 +1,7 @@
 {
+  "/_not-found/page": "app/_not-found/page.js",
   "/api/products/route": "app/api/products/route.js",
   "/card/page": "app/card/page.js",
-  "/test/page": "app/test/page.js",
-  "/page": "app/page.js"
+  "/page": "app/page.js",
+  "/[productId]/page": "app/[productId]/page.js"
 }
